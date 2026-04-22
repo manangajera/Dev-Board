@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  /* Premium Obsidian & Zinc Palette */
+  --color-bg-primary: #09090b;
+  --color-bg-secondary: #18181b;
+  --color-bg-tertiary: #27272a;
+  --color-bg-card: rgba(255, 255, 255, 0.03);
+  --color-bg-card-hover: rgba(255, 255, 255, 0.06);
+  
+  /* Modern Indigo Accent (Linear/Vercel style) */
+  --color-accent: #6366f1;
+  --color-accent-light: #818cf8;
+  --color-accent-dark: #4f46e5;
+  --color-purple: #a855f7;
+  
+  /* Harmonized Status Colors */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #f43f5e;
+  --color-info: #0ea5e9;
+  
+  /* High-Performance Typography */
+  --color-text-primary: #fafafa;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+  
+  /* Subtle Glass & Border Tokens */
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-border-hover: rgba(255, 255, 255, 0.12);
+  
+  --font-sans: 'Inter', 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  
+  --backdrop-blur-glass: blur(16px);
+  
+  --width-sidebar: 16rem;
+  --width-sidebar-collapsed: 4rem;
+  
+  --animate-fade-in: fade-in 0.3s ease-out;
+  --animate-slide-up: slide-up 0.3s ease-out;
+  --animate-shimmer: shimmer 1.5s infinite;
+}
+
+body {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+}
